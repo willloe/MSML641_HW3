@@ -1,0 +1,7 @@
+{
+  "train_size": 25000,
+  "test_size": 25000,
+  "avg_train_len": 231.24992,
+  "avg_test_len": 230.80084,
+  "vocab_size": 10000
+}
